@@ -1,0 +1,10 @@
+/* FleexKit - Main Stylesheet */
+
+.fleexkit-test {
+    padding: 20px;
+    background: #f5f5f5;
+    border-left: 4px solid #6a4c93;
+    font-family: sans-serif;
+    font-size: 16px;
+    color: #333;
+}

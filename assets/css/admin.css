@@ -1,0 +1,687 @@
+/* ============================================================
+   FleexKit Admin — Theme Builder & Popup Builder UI
+   ============================================================ */
+
+/* ---------- Page Wrapper ---------- */
+.fleexkit-admin-wrap {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 20px 20px 20px 0;
+}
+
+.fleexkit-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.fleexkit-page-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fleexkit-page-header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ---------- Create Template Button ---------- */
+.fleexkit-btn-create {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #6A42F4;
+    color: #fff !important;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.1s;
+    line-height: 1;
+}
+
+.fleexkit-btn-create:hover {
+    background: #5534d4;
+    color: #fff !important;
+    transform: translateY(-1px);
+}
+
+.fleexkit-btn-create .fk-plus {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+/* ---------- Tutorial / Secondary Buttons ---------- */
+.fleexkit-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: transparent;
+    color: #6A42F4 !important;
+    border: 1.5px solid #6A42F4;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+.fleexkit-btn-outline:hover {
+    background: #6A42F4;
+    color: #fff !important;
+}
+
+/* ---------- Tabs ---------- */
+.fleexkit-tabs-nav {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 0;
+    gap: 0;
+    overflow-x: auto;
+}
+
+.fleexkit-tab-btn {
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    padding: 14px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.fleexkit-tab-btn:hover {
+    color: #6A42F4;
+}
+
+.fleexkit-tab-btn.active {
+    color: #6A42F4;
+    border-bottom-color: #6A42F4;
+    font-weight: 700;
+}
+
+/* ---------- Tab Content ---------- */
+.fleexkit-tab-content {
+    display: none;
+    padding-top: 24px;
+}
+
+.fleexkit-tab-content.active {
+    display: block;
+}
+
+/* ---------- Template List ---------- */
+.fleexkit-template-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fleexkit-template-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f8f8;
+    border-radius: 6px;
+    padding: 16px 20px;
+    border-left: 4px solid #6A42F4;
+    transition: box-shadow 0.2s;
+}
+
+.fleexkit-template-item:hover {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.fleexkit-template-name {
+    font-size: 15px;
+    font-weight: 500;
+    color: #222;
+}
+
+.fleexkit-template-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Manage Conditions */
+.fk-btn-conditions {
+    background: #6A42F4;
+    color: #fff !important;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-decoration: none;
+}
+.fk-btn-conditions:hover { background: #5534d4; color:#fff !important; }
+
+/* Edit Template */
+.fk-btn-edit {
+    background: #3a3f4a;
+    color: #fff !important;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-decoration: none;
+}
+.fk-btn-edit:hover { background: #23272e; color:#fff !important; }
+
+/* Delete */
+.fk-btn-delete {
+    background: #e83b3b;
+    color: #fff !important;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+    line-height: 1;
+}
+.fk-btn-delete:hover { background: #c0392b; }
+
+/* ---------- Empty State ---------- */
+.fleexkit-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: #888;
+}
+
+.fleexkit-empty svg {
+    opacity: 0.3;
+    margin-bottom: 16px;
+}
+
+.fleexkit-empty p {
+    font-size: 15px;
+    margin: 0;
+}
+
+/* ---------- Modal Overlay ---------- */
+.fk-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    z-index: 99999;
+    align-items: center;
+    justify-content: center;
+}
+
+.fk-modal-overlay.open {
+    display: flex;
+}
+
+.fk-modal {
+    background: #fff;
+    border-radius: 10px;
+    padding: 32px 36px;
+    width: 460px;
+    max-width: 92vw;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+    animation: fkModalIn 0.2s ease;
+}
+
+@keyframes fkModalIn {
+    from { opacity: 0; transform: translateY(-20px) scale(0.97); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.fk-modal-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #888;
+    line-height: 1;
+}
+
+.fk-modal-close:hover { color: #222; }
+
+.fk-modal h2 {
+    margin: 0 0 24px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.fk-modal label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+.fk-modal input[type="text"],
+.fk-modal select {
+    width: 100%;
+    padding: 10px 13px;
+    border: 1.5px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #222;
+    outline: none;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.fk-modal input[type="text"]:focus,
+.fk-modal select:focus {
+    border-color: #6A42F4;
+}
+
+.fk-modal .fk-field {
+    margin-bottom: 18px;
+}
+
+.fk-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.fk-btn-cancel {
+    background: none;
+    border: 1.5px solid #ddd;
+    border-radius: 6px;
+    padding: 9px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #555;
+    transition: border-color 0.2s;
+}
+.fk-btn-cancel:hover { border-color: #888; }
+
+.fk-btn-submit {
+    background: #6A42F4;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.fk-btn-submit:hover { background: #5534d4; }
+.fk-btn-submit:disabled { background: #b0a4f0; cursor: not-allowed; }
+
+/* ---------- Conditions Modal ---------- */
+.fk-conditions-list {
+    max-height: 280px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 16px;
+}
+
+.fk-condition-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.fk-condition-row select {
+    flex: 1;
+}
+
+.fk-add-condition {
+    background: none;
+    border: 1.5px dashed #6A42F4;
+    color: #6A42F4;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%;
+    margin-top: 4px;
+}
+
+.fk-add-condition:hover { background: #f0ecff; }
+
+.fk-remove-condition {
+    background: #e83b3b;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 9px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* ---------- Notice ---------- */
+.fk-notice {
+    padding: 10px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    display: none;
+}
+.fk-notice.success { background: #e8f5e9; color: #2e7d32; border-left: 3px solid #4caf50; }
+.fk-notice.error   { background: #fdecea; color: #c62828; border-left: 3px solid #e53935; }
+
+/* ============================================================
+   Sidebar Layout & Premium Dashboard
+   ============================================================ */
+
+.fleexkit-has-sidebar {
+    display: flex;
+    min-height: calc(100vh - 80px);
+    margin: 30px 20px 0 0;
+    gap: 30px;
+}
+
+.fleexkit-sidebar {
+    width: 260px;
+    background: #1a1a2e;
+    border-radius: 12px;
+    padding: 30px 0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.fk-sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 30px 40px;
+}
+
+.fk-sidebar-logo span {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.fk-sidebar-nav {
+    flex: 1;
+}
+
+.fk-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 30px;
+    color: rgba(255,255,255,0.7) !important;
+    text-decoration: none !important;
+    transition: all 0.3s;
+    border-left: 4px solid transparent;
+}
+
+.fk-nav-item .dashicons {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+}
+
+.fk-nav-item:hover, .fk-nav-item.active {
+    background: rgba(255,255,255,0.05);
+    color: #fff !important;
+    border-left-color: #6A42F4;
+}
+
+.fk-nav-text strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.fk-nav-text small {
+    display: block;
+    font-size: 11px;
+    opacity: 0.6;
+    margin-top: 2px;
+}
+
+.fk-sidebar-footer {
+    padding: 20px 30px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 12px;
+    opacity: 0.4;
+}
+
+.fleexkit-admin-main {
+    flex: 1;
+}
+
+/* Dashboard Cards */
+.fk-welcome-card {
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-left: 4px solid #6A42F4;
+}
+
+.fk-welcome-card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.fk-welcome-card p {
+    margin: 0 0 20px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.fk-welcome-card a {
+    font-weight: 600;
+    text-decoration: none;
+    color: #6A42F4;
+}
+
+/* Widgets Grid */
+.fleexkit-main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.fleexkit-main-header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0 0 4px !important;
+}
+
+.fleexkit-main-header p {
+    margin: 0;
+    color: #666;
+}
+
+.fleexkit-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.fk-bulk-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #222;
+}
+
+.fleexkit-widget-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.fk-widget-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+    border: 1px solid #eee;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.fk-widget-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.fk-widget-info h3 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.fk-widget-status {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.fk-widget-status.on { background: #e8f5e9; color: #2e7d32; }
+.fk-widget-status.off { background: #f5f5f5; color: #999; }
+
+/* iOS Toggle Switch */
+.fk-switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+}
+
+.fk-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.fk-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #e0e0e0;
+  transition: .4s;
+}
+
+.fk-slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: .4s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+input:checked + .fk-slider {
+  background-color: #6A42F4;
+}
+
+input:focus + .fk-slider {
+  box-shadow: 0 0 1px #6A42F4;
+}
+
+input:checked + .fk-slider:before {
+  transform: translateX(20px);
+}
+
+.fk-slider.fk-round {
+  border-radius: 34px;
+}
+
+.fk-slider.fk-round:before {
+  border-radius: 50%;
+}
+/* ---------- Select2 Custom Styles ---------- */
+.select2-container--default .select2-selection--single {
+    border: 1.5px solid #ddd;
+    border-radius: 6px;
+    height: 40px;
+    padding: 5px 8px;
+    outline: none !important;
+}
+
+.select2-container--default .select2-selection--single:focus,
+.select2-container--default.select2-container--open .select2-selection--single {
+    border-color: #6A42F4;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 28px;
+    font-size: 14px;
+    color: #222;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 38px;
+}
+
+.select2-dropdown {
+    border: 1.5px solid #6A42F4;
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    z-index: 999999 !important;
+}
+
+.select2-results__option {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected] {
+    background-color: #6A42F4;
+}
+
+.select2-container .select2-search--inline .select2-search__field {
+    margin-top: 7px;
+}
